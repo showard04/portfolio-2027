@@ -1,0 +1,21 @@
+/* Dog */
+.brand-group{display:flex;align-items:center;gap:9px}
+.dog-button{position:relative;padding:0;border:0;background:none;cursor:pointer;line-height:0}
+.dog-button:focus-visible,.flip-button:focus-visible{outline:2px dashed var(--green);outline-offset:4px}
+.dog{width:40px;height:40px;transition:transform .2s}
+.dog-button:hover .dog{transform:rotate(-10deg)}
+.dog-button.is-petted .dog{animation:hop .45s ease}
+.woof{position:absolute;left:50%;top:100%;translate:-50% 4px;padding:4px 10px;border:1px solid var(--border);border-radius:12px;background:#fcfcf7;color:var(--ink);font:12px/1.4 var(--body);white-space:nowrap;z-index:6}
+.woof:empty{display:none}
+@keyframes hop{35%{transform:translateY(-7px) rotate(8deg)}70%{transform:translateY(1px) rotate(-5deg)}}
+
+/* Card: --tilt is the resting angle, --rx/--ry follow the cursor, --flip turns it */
+.welcome-layout>.profile-card{--tilt:2deg;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(calc(var(--ry,0deg) + var(--flip,0deg))) rotate(var(--tilt));transition:transform .18s ease-out;cursor:pointer}
+.card-back{display:none}
+.card-back ul{margin:12px 0;padding-left:18px;font-size:14px;line-height:2;color:#5f7750}
+.profile-card.is-flipped>:not(.card-back,.flip-button){display:none}
+.profile-card.is-flipped .card-back{display:block}
+.welcome-layout>.profile-card.is-flipped{display:flex;flex-direction:column;justify-content:space-between}
+.flip-button{display:block;margin-top:14px;padding:0;border:0;background:none;color:#5a7447;font:12px var(--body);cursor:pointer}
+@media(max-width:800px){.welcome-layout>.profile-card{--tilt:1deg}}
+@media(max-width:600px){.welcome-layout>.profile-card{--tilt:0deg}.dog{width:36px;height:36px}}
