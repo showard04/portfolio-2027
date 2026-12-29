@@ -19,3 +19,19 @@
 .flip-button{display:block;margin-top:14px;padding:0;border:0;background:none;color:#5a7447;font:12px var(--body);cursor:pointer}
 @media(max-width:800px){.welcome-layout>.profile-card{--tilt:1deg}}
 @media(max-width:600px){.welcome-layout>.profile-card{--tilt:0deg}.dog{width:36px;height:36px}}
+
+/* Circle transition */
+@view-transition{navigation:auto}
+.circle-cover{position:fixed;inset:0;z-index:20;background:#e9efdf;animation:grow-circle .6s ease-in forwards}
+@keyframes grow-circle{from{clip-path:circle(0 at var(--ox) var(--oy))}to{clip-path:circle(150vmax at var(--ox) var(--oy))}}
+
+/* The room */
+.world{flex:1;width:calc(100% - 48px);max-width:900px;margin:0 auto;padding:48px 0;text-align:center}
+.world h1{margin-bottom:8px}
+.room{display:flex;justify-content:center;align-items:flex-end;gap:clamp(12px,6vw,80px);margin-top:56px;padding:0 12px 56px;border-bottom:10px solid #cdd8bc}
+.thing{display:flex;flex-direction:column;align-items:center;gap:14px;width:170px;transition:transform .2s}
+.thing svg{width:100%;height:auto}
+.thing span{padding:5px 16px;border:1px solid #ced9c0;border-radius:30px;font-size:13px;color:#5a7347;white-space:nowrap;background:var(--paper)}
+.thing:hover,.thing:focus-visible{transform:translateY(-10px)}
+.thing:hover span,.thing:focus-visible span{background:#e8efdd}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}
