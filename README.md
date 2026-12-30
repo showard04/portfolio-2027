@@ -11,5 +11,5 @@ I built the site with HTML, CSS, vanilla JavaScript, and SVG. The visitor pass p
 
 Run locally:
 1. From the repository root, start a static server with Python 3
-2. python3 -m http.server 4173 --directory dist
+2. Run this command in terminal: python3 -m http.server 4173 --directory dist
 3. Open localhost:4173. No build step or package installation is required.
