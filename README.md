@@ -6,11 +6,11 @@ I designed the site around three objects
 - Flip my profile card for a glimpse of my life outside of software, including amateur boxing and volunteering at a dog shelter.
 Select Say hello to view my [résumé](dist/resume.pdf), send me an email, or connect on LinkedIn.
 
-How the pass works:
+**How the pass works:**
 I built the site with HTML, CSS, vanilla JavaScript, and SVG. The visitor pass pivots around the spot where you grab it, bends as you drag it, and flutters when you let go. JavaScript calculates the motion, and CSS animates the individual strips that make up the pass.
 
-Run locally:
+**Run locally:**
 1. Clone the repository
-2. From the repository root, start a static server with Python 3
-3. Run this command in terminal: python3 -m http.server 4173 --directory dist
+2. From the repository root, start a static server with Python 3 by running this command in terminal:
+   **python3 -m http.server 4173 --directory dist**
 4. Open localhost:4173. No build step or package installation is required.
