@@ -10,6 +10,7 @@ How the pass works
 I built the site with HTML, CSS, vanilla JavaScript, and SVG. The visitor pass pivots around the spot where you grab it, bends as you drag it, and flutters when you let go. JavaScript calculates the motion, and CSS transforms animate the individual strips that make up the pass.
 
 Run locally:
-1. From the repository root, start a static server with Python 3
-2. Run this command in terminal: python3 -m http.server 4173 --directory dist
-3. Open localhost:4173. No build step or package installation is required.
+1. Clone the repository
+2. From the repository root, start a static server with Python 3
+3. Run this command in terminal: python3 -m http.server 4173 --directory dist
+4. Open localhost:4173. No build step or package installation is required.
